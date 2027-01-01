@@ -904,6 +904,10 @@ void close_loading_file(LoadingFileT)(ref LoadingFileT file) {
 	}
 }
 
+void close_bpm_file(ref BPMFileHandle file) {
+	file.serial_file.close;
+}
+
 void close_bwi_file(BWIFileT)(ref BWIFileT file) {
 	file.serial_file.close;	
 }

@@ -384,6 +384,10 @@ void close_loading_file(LoadingFileHandle file_handle) {
 		wopwopd.close_loading_file(file_handle.vector_file_handle);
 	} 
 }
+void close_bpm_file(wopwopd.loading.BPMFileHandle file_handle) {
+	wopwopd.loading.close_bpm_file(file_handle);
+}
+
 void close_bwi_file(wopwopd.loading.BWIFileHandle file_handle) {
 	wopwopd.close_loading_file(file_handle);
 }
@@ -451,6 +455,7 @@ void python_loading_function_wraps() {
 
 	def!create_aperiodic_bwi_file;
 	def!(wopwopd.loading.append_bwi_data);
+	def!close_bpm_file;
 	def!close_bwi_file;
 }
 

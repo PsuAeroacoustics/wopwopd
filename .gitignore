@@ -2,3 +2,8 @@ libwopwopd.a
 libwopwopd.so
 .dub
 dub.selections.json
+libwopwopd.pyd
+wopwopd.dll
+wopwopd.lib
+wopwopd.exp
+wopwopd.pdb
